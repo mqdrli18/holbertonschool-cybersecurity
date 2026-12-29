@@ -10,6 +10,6 @@ cat > /etc/logrotate.d/app <<'EOF'
     rotate 7
     missingok
     notifempty
-    create 0640 root www-data
+    create 0640 root $2
 }
 EOF
