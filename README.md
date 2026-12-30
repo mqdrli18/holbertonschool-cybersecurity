@@ -1,11 +1,22 @@
-Create a short and professional `README.md` for a Linux Bash scripting task.
+Create a professional and beginner-friendly README.md file for a Bash scripting project called **0-logging.sh**.
 
-Explain the following steps:
-1. Create `0-its_me.sh` using `id -un`.
-2. Make it executable and test it locally.
-3. Transfer it to the target machine using `scp`.
-4. Execute it remotely using `ssh`.
-5. Read the flag from `0-flag.txt`.
-6. Download the flag file using `scp`.
+The script demonstrates Linux I/O redirection by redirecting all standard output (stdout) and standard error (stderr) to a log file provided as the first command-line argument.
 
-Use simple English, include the commands in code blocks, and briefly explain what each command does. Keep it concise and beginner-friendly.
+Include the following sections:
+
+1. **Project Overview** – Briefly explain the purpose of the script.
+2. **Objectives** – Explain stdout, stderr, file descriptors, and global output redirection.
+3. **Script** – Show the complete Bash script.
+4. **How It Works** – Explain `exec > "$1" 2>&1`, `echo`, and `>&2`.
+5. **Usage** – Provide commands to make the script executable and run it:
+   - `chmod +x 0-logging.sh`
+   - `./0-logging.sh execution.log`
+6. **Expected Output** – Show the contents of `execution.log`:
+   ```text
+   Starting Task
+   Doing Work
+   Error: Work Failed
+   ```
+7. **Key Takeaways** – Summarize the main Linux redirection concepts learned.
+
+Use clear English, simple technical explanations, proper Markdown formatting, and a professional GitHub style. Keep the README concise and suitable for a beginner learning Bash scripting and Linux system administration.
