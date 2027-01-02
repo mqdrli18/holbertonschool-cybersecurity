@@ -1,6 +1,6 @@
 #!/bin/bash
 awk -F: '$3 >= 1000 {print $1}' "$1" | while read user; do
-    groups "$user" | tr ' ' '\n' | grep -E '^(disk|docker|shadow)$' | while read group; do
+    id -nG "$user" | tr ' ' '\n' | grep -E '^(disk|docker|shadow)$' | while read group; do
         echo "$user:$group"
     done
 done
