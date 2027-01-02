@@ -4,7 +4,7 @@ PACKAGE="$1"
 FILE="$2"
 
 if ! dpkg -s "$PACKAGE" >/dev/null 2>&1; then
-    apt-get install -y "$PACKAGE"
+    apt-get install -y "$1"
 fi
 
 if grep -q "pam_pwquality.so" "$FILE"; then
